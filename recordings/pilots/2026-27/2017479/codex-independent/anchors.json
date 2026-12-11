@@ -1,0 +1,282 @@
+{
+  "schema_version": "pilot-0.2",
+  "match_id": "2017479",
+  "source_sha256": {
+    "rallies.csv": "237f3f9d3cd7c50ddcb27efb1b8106e5fdde56ce60d6012d4a10caa49c8ac376",
+    "match.json": "f5c4da23dc79213ef79d708c5878220f9e3b299c537935ad615516eee5e13aac"
+  },
+  "sets": {
+    "1": {
+      "first_server": {
+        "team": "them",
+        "source": "observed",
+        "evidence": {
+          "video_id": "part1",
+          "time": 1461.8,
+          "basis": "visible_first_serve",
+          "confidence": "medium"
+        }
+      },
+      "checkpoints": [
+        {
+          "rally": 2,
+          "label": "R6",
+          "serving": "them",
+          "source": "observed",
+          "evidence": {
+            "video_id": "part1",
+            "time": 1482,
+            "basis": "visible_formation",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 3,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 1506.7,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 4,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 1543.5,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 7,
+          "label": "R2",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 1609,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 12,
+          "label": "R4",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 1787,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 17,
+          "label": "R5",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 1930,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 23,
+          "label": "R6",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 2109,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 26,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 2181,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    "3": {
+      "first_server": {
+        "team": "them",
+        "source": "observed",
+        "evidence": {
+          "video_id": "part1",
+          "time": 4131,
+          "basis": "visible_first_serve",
+          "confidence": "medium"
+        }
+      },
+      "checkpoints": [
+        {
+          "rally": 2,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 4165,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 16,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 4546,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 17,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 4580,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 37,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 5187,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    "4": {
+      "checkpoints": [
+        {
+          "rally": 11,
+          "label": "R2",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 5910.5,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 14,
+          "label": "R3",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 5974,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 25,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 6346,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 31,
+          "label": "R2",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 6510.5,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        }
+      ],
+      "first_server": {
+        "team": "them",
+        "source": "observed",
+        "evidence": {
+          "video_id": "part1",
+          "time": 5642,
+          "basis": "visible_first_serve",
+          "confidence": "medium"
+        }
+      }
+    },
+    "2": {
+      "first_server": {
+        "team": "us",
+        "source": "observed",
+        "evidence": {
+          "video_id": "part1",
+          "time": 2904,
+          "basis": "visible_first_serve",
+          "confidence": "medium"
+        }
+      },
+      "checkpoints": [
+        {
+          "rally": 21,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 3409,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        },
+        {
+          "rally": 44,
+          "label": "R1",
+          "serving": "us",
+          "source": "derived",
+          "evidence": {
+            "video_id": "part1",
+            "time": 4005,
+            "basis": "verified_service_order",
+            "confidence": "medium"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "match_id": "2017479",
+  "source_revision": "0449aacc42513b6cf2d659b6b1ad308974a09e96",
+  "remote_checked_revision": "13c3ee8447ac04186b9dbc56b286f5c34980146d",
+  "source_sha256": {
+    "rallies.csv": "237f3f9d3cd7c50ddcb27efb1b8106e5fdde56ce60d6012d4a10caa49c8ac376",
+    "manifest.json": "0f04188601ab96b15b4d0256c5e1538ca97b38fb7d4485862aa7a85d2a15c0a5",
+    "match.json": "f5c4da23dc79213ef79d708c5878220f9e3b299c537935ad615516eee5e13aac"
+  },
+  "actual_available_at": "2026-12-11T18:51:25.053386+00:00",
+  "review": {
+    "complete": 12,
+    "not_reviewed": 0,
+    "partial": 158
+  },
+  "action_count": 946,
+  "confidence": {
+    "medium": 766,
+    "high": 49,
+    "low": 131
+  },
+  "by_side": {
+    "them": 387,
+    "us": 559
+  },
+  "by_skill": {
+    "serve": 167,
+    "reception": 135,
+    "set": 201,
+    "block": 125,
+    "attack": 204,
+    "dig": 114
+  },
+  "known_hs11_actor": 276,
+  "known_outcome": 520,
+  "participants": [
+    36,
+    54,
+    63,
+    112,
+    117,
+    200,
+    241,
+    243,
+    273,
+    277
+  ],
+  "participants_complete": false,
+  "sets": {
+    "1": {
+      "review": {
+        "partial": 44,
+        "complete": 2
+      },
+      "actions": 287,
+      "actions_by_side": {
+        "them": 127,
+        "us": 160
+      },
+      "confidence": {
+        "medium": 227,
+        "high": 37,
+        "low": 23
+      },
+      "known_hs11_actor": 122,
+      "known_outcome": 174,
+      "no_action_rows": [
+        13
+      ],
+      "verified_lineups": 4,
+      "rotation": {
+        "discontinuities": [],
+        "eligible": 46,
+        "inferred": 45,
+        "known": 46,
+        "observed": 1,
+        "official_rallies": 46,
+        "rallies": 46,
+        "unknown": 0
+      }
+    },
+    "2": {
+      "review": {
+        "partial": 41,
+        "complete": 3
+      },
+      "actions": 218,
+      "actions_by_side": {
+        "them": 96,
+        "us": 122
+      },
+      "confidence": {
+        "medium": 206,
+        "low": 8,
+        "high": 4
+      },
+      "known_hs11_actor": 57,
+      "known_outcome": 135,
+      "no_action_rows": [
+        1,
+        4
+      ],
+      "verified_lineups": 0,
+      "rotation": {
+        "discontinuities": [],
+        "eligible": 44,
+        "inferred": 44,
+        "known": 44,
+        "observed": 0,
+        "official_rallies": 44,
+        "rallies": 44,
+        "unknown": 0
+      }
+    },
+    "3": {
+      "review": {
+        "partial": 41,
+        "complete": 5
+      },
+      "actions": 239,
+      "actions_by_side": {
+        "them": 79,
+        "us": 160
+      },
+      "confidence": {
+        "medium": 201,
+        "low": 36,
+        "high": 2
+      },
+      "known_hs11_actor": 68,
+      "known_outcome": 133,
+      "no_action_rows": [],
+      "verified_lineups": 0,
+      "rotation": {
+        "discontinuities": [],
+        "eligible": 46,
+        "inferred": 46,
+        "known": 46,
+        "observed": 0,
+        "official_rallies": 46,
+        "rallies": 46,
+        "unknown": 0
+      }
+    },
+    "4": {
+      "review": {
+        "partial": 32,
+        "complete": 2
+      },
+      "actions": 202,
+      "actions_by_side": {
+        "them": 85,
+        "us": 117
+      },
+      "confidence": {
+        "low": 64,
+        "medium": 132,
+        "high": 6
+      },
+      "known_hs11_actor": 29,
+      "known_outcome": 78,
+      "no_action_rows": [],
+      "verified_lineups": 1,
+      "rotation": {
+        "discontinuities": [],
+        "eligible": 34,
+        "inferred": 34,
+        "known": 34,
+        "observed": 0,
+        "official_rallies": 34,
+        "rallies": 34,
+        "unknown": 0
+      }
+    }
+  },
+  "rotation": {
+    "eligible_rallies": 170,
+    "known_rotation": 170,
+    "logged_rallies": 170,
+    "official_rallies": 170
+  },
+  "complete_rallies": [
+    [
+      1,
+      33
+    ],
+    [
+      1,
+      37
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      2,
+      28
+    ],
+    [
+      3,
+      28
+    ],
+    [
+      3,
+      30
+    ],
+    [
+      3,
+      32
+    ],
+    [
+      3,
+      39
+    ],
+    [
+      3,
+      45
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      29
+    ]
+  ],
+  "verified_lineups": 5,
+  "limitations": [
+    "All 170 official rally intervals viewed; most at 1fps with targeted higher cadence. 158 partial, not a full contact census.",
+    "Short-rally refinements deliberately selected; eligible individual rates cannot generalize.",
+    "Opening overlay obscures contacts, camera clips right service zone in sets 2/4, far-side identity largely unreadable, net exchanges occluded, exact role/lineup continuity not always observable.",
+    "Five lineup snapshots only; no complete formal substitution ledger.",
+    "Three reviewed rows lack compatible actions.",
+    "Local/YouTube alignment unverified.",
+    "Rotation reconstruction 169 inferred, 1 observed, depends on medium/indirect anchors; not independently accepted."
+  ],
+  "elapsed": "Resume 18:30\u201318:50 UTC \u224820 min elapsed wall clock, four parallel set workers, additional time for integration/handoff. Prior documented active sessions \u224815 min excluding interruption; actual compute/quota accounting unavailable."
+}
